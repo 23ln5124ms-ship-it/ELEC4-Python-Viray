@@ -1,9 +1,12 @@
 # Name: Mariel Viray
 # Section: IV-BSIT B
 # Activity: P8 - Inheritance and Polymorphism
-# Date: December 5,2026
+# Date: December 2026
+
 
 class Person:
+    """Parent class with common attributes."""
+
     def __init__(self, name, age):
         self.name = name
         self.age = age
@@ -13,28 +16,53 @@ class Person:
 
 
 class Student(Person):
-    def __init__(self, name, age, course):
+    """Child class: adds student ID, course, and a study method."""
+
+    def __init__(self, name, age, student_id, course):
         super().__init__(name, age)
+        self.student_id = student_id
         self.course = course
 
-    def introduce(self):
-        print("I am " + self.name + ", a student taking " + self.course + ".")
+    def introduce(self):  # overrides Person.introduce
+        print("Annyeong! I am " + self.name + ", a student taking " + self.course + ".")
+
+    def study(self):  # method only a Student has
+        print(self.name + " is studying for the " + self.course + " course.")
 
 
 class Teacher(Person):
-    def __init__(self, name, age, subject):
+    """Child class: adds employee ID, subject, and a teach method."""
+
+    def __init__(self, name, age, employee_id, subject):
         super().__init__(name, age)
+        self.employee_id = employee_id
         self.subject = subject
 
-    def introduce(self):
-        print("I am " + self.name + ", and I teach " + self.subject + ".")
+    def introduce(self):  # overrides Person.introduce
+        print("I am " + self.name + ", a teacher of " + self.subject + ".") 
+    def teach(self):  # method only a Teacher has
+        print(self.name + " is teaching " + self.subject + " today.")
 
 
+# ----- Polymorphism demo -----
 people = [
-    Person("Mario Viray", 58),
-    Student("Mariel Viray", 21, "IV-BSIT-B"),
-    Teacher("Gina Viray", 53, "Grade 4"),
+    Student("Mariel Viray", 21, "23-LN-5124", "BSIT"),
+    Student("Margie Viray", 20, "23-LN-1432", "BTVTED"),
+    Teacher("Carl Ferrer", 35, "T-101", "Python Programming"),
 ]
 
+print("===== INTRODUCTIONS (polymorphism) =====")
 for person in people:
-    person.introduce()
+    person.introduce()  # each object answers in its own way
+
+print("\n===== STUDENT DETAILS =====")
+for person in people:
+    if isinstance(person, Student):
+        print("Name:", person.name, "\nID:", person.student_id, "\nCourse:", person.course)
+        person.study()
+
+print("\n===== TEACHER DETAILS =====")
+for person in people:
+    if isinstance(person, Teacher):
+        print("Name:", person.name, "\nID:", person.employee_id, "\nSubject:", person.subject)
+        person.teach()

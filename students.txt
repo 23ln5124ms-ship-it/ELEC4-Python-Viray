@@ -1,0 +1,4 @@
+23-LN-5124,Mariel Viray,IV-BSIT-B,1.75
+23-LN-2088,Mario Viray,III-BSIT-A,1.25
+23-LN-3111,Margie Viray,IV-BTVTED-A,1.5
+23-LN-4655,Christian Viray,IV-BSCRIM,1.75
