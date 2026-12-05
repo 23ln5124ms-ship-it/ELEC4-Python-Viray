@@ -1,2 +1,5 @@
 23-LN-5124,Mariel V. Viray,IV-BSIT-B,91.55
 23-ln-1432,Margie Villaruz Viray,II-BTVTED-A,93.89
+22-LN-5464,Christian V. Viray,III-BSCRIM-C,88.76
+24-LN-9766,Mario V. Viray,I-BIT-A,89.99
+23-LN-5444,Arabella V. Udtohan,III-BSPA-A,91.0
