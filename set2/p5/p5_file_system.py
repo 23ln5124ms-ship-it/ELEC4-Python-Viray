@@ -1,7 +1,7 @@
 # Name: Mariel Viray
 # Section: IV-BSIT B
 # Activity: P5 - Student Information File System
-# Date: December 5,2026
+# Date: December 5, 2026
 
 FILENAME = "students.txt"
 students = []
