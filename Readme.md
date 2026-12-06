@@ -18,7 +18,7 @@
 - P1: `python set1/p1/p1_grade_calculator.py`
 - P2: `python set1/p2/p2_main.py`
 - P3: `python set1/p3/p3_record_manager.py`
-- P4: `python set1/p4/p4_exceptions.py`
+- P4: `python set1/p4/p4_exceptions.py`1
 
 ## Screenshots
 
